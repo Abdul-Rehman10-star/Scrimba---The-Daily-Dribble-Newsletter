@@ -1,0 +1,40 @@
+h1 {
+    color: #121212;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+img {
+    width: 380px;
+    border: 3px #121212 solid;
+    
+}
+
+button {
+    background-color: #121212;
+    color: white;
+}
+
+body {
+    width: 400px; 
+}
+
+input, 
+button {
+    width: 300px;
+    display: block;
+    margin: auto;
+    margin-bottom: 10px;
+    border: 3px #121212 solid; 
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 20px;
+    padding-left: 20px; 
+    box-sizing: border-box; 
+    text-align: center;
+}
+
+.terms {
+    text-align: center;
+    
+}
